@@ -23,21 +23,16 @@ Welcome Michi Mutsuzaki (<A HREF="https://github.com/m1ch1">m1ch1</A>) as a new 
 <H2>Overview</H2>
 
 There are many new serving databases available, including:
- * <a href="http://www.brianfrankcooper.net/pubs/pnuts.pdf">PNUTS</a>
- * <A HREF="http://research.google.com/archive/bigtable.html">BigTable</A>
  * <A HREF="http://hadoop.apache.org/hbase/">HBase</A>
  * <A HREF="http://hypertable.org/">Hypertable</A>
- * <A HREF="http://www.microsoft.com/windowsazure/">Azure</A>
  * <A HREF="http://incubator.apache.org/cassandra/">Cassandra</A>
- * <A HREF="http://couchdb.apache.org/">CouchDB</A>
+ * <A HREF="http://couchbase.com/">Couchbase</A>
  * <A HREF="http://project-voldemort.com/">Voldemort</A>
- * <A HREF="http://www.mongodb.org/">MongoDb</A>
+ * <A HREF="http://www.mongodb.org/">MongoDB</A>
  * <A HREF="http://www.orientdb.org/">OrientDB</A>
  * <A HREF="http://www.infinispan.org/">Infinispan</A>
- * <A HREF="http://wiki.github.com/cliffmoon/dynomite/dynomite-framework">Dynomite</A>
  * <A HREF="http://redis.io/">Redis</A>
  * <A HREF="http://www.vmware.com/products/application-platform/vfabric-gemfire/overview.html">GemFire</A>
- * <A HREF="http://www.gigaspaces.com/xap">GigaSpaces XAP</A>
  * <A HREF="http://aws.amazon.com/dynamodb/">DynamoDB</A>
  * <A HREF="http://tarantool.org">Tarantool</A>
  * <A HREF="http://http://memcached.org">Memcached</A>
