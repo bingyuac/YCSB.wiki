@@ -2,9 +2,9 @@
 
 h2. News
 
-YCSB 0.5.0 ("release note":https://github.com/brianfrankcooper/YCSB/releases/tag/0.5.0) is now available for download. Give it a try!
+YCSB 0.6.0 ("release note":https://github.com/brianfrankcooper/YCSB/releases/tag/0.6.0) is now available for download. Give it a try!
 
-"https://github.com/brianfrankcooper/YCSB/releases/download/0.5.0/ycsb-0.5.0.tar.gz":https://github.com/brianfrankcooper/YCSB/releases/download/0.5.0/ycsb-0.5.0.tar.gz
+"https://github.com/brianfrankcooper/YCSB/releases/download/0.6.0/ycsb-0.6.0.tar.gz":https://github.com/brianfrankcooper/YCSB/releases/download/0.6.0/ycsb-0.6.0.tar.gz
 
 h2. Links
 
@@ -26,7 +26,7 @@ There are many new serving databases available, including:
  * <a href="http://www.brianfrankcooper.net/pubs/pnuts.pdf">PNUTS</a>
  * <A HREF="http://research.google.com/archive/bigtable.html">BigTable</A>
  * <A HREF="http://hadoop.apache.org/hbase/">HBase</A>
- * <A HREF="http://hypertable.org/">Hypertable
+ * <A HREF="http://hypertable.org/">Hypertable</A>
  * <A HREF="http://www.microsoft.com/windowsazure/">Azure</A>
  * <A HREF="http://incubator.apache.org/cassandra/">Cassandra</A>
  * <A HREF="http://couchdb.apache.org/">CouchDB</A>
@@ -39,6 +39,8 @@ There are many new serving databases available, including:
  * <A HREF="http://www.vmware.com/products/application-platform/vfabric-gemfire/overview.html">GemFire</A>
  * <A HREF="http://www.gigaspaces.com/xap">GigaSpaces XAP</A>
  * <A HREF="http://aws.amazon.com/dynamodb/">DynamoDB</A>
+ * <A HREF="http://tarantool.org">Tarantool</A>
+ * <A HREF="http://http://memcached.org">Memcached</A>
 ...and many others
 
 It is difficult to decide which system is right for your application, partially because the features differ between systems, and partially because there is not an easy way to compare the performance of one system versus another.
