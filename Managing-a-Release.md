@@ -631,8 +631,9 @@ Once the release is out, there are a few final steps to take care of.
 
 Below are prior release issues, so you can get a better idea of timing and the kinds of status updates that have been useful before.
 
-* Version 0.2.0 - RM Sean Busbey - #266
-* Version 0.3.0 - RM Govind Kamat - #358
+* Version 0.2.0 - RM Sean Busbey - [#266](https://github.com/brianfrankcooper/YCSB/issues/266)
+* Version 0.3.0 - RM Govind Kamat - [#358](https://github.com/brianfrankcooper/YCSB/issues/358)
 * Version 0.3.1 - RM Sean Busbey - [#391](https://github.com/brianfrankcooper/YCSB/issues/391)
 * Version 0.4.0 - RM Rob Moore - [#409](https://github.com/brianfrankcooper/YCSB/issues/409)
 * Version 0.5.0 - RM Connor McCoy - [#456](https://github.com/brianfrankcooper/YCSB/issues/456)
+* Version 0.6.0 - RM Eugene Blikh - [#542](https://github.com/brianfrankcooper/YCSB/issues/542)
