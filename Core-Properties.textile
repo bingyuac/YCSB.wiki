@@ -32,6 +32,10 @@
 
 <H2>Measurement properties</H2>
 <p>These properties apply to each measurement type:</p>
+<H3>hdrhistogram</H3>
+<UL>
+<LI><b>hdrhistogram.percentiles</b>: comma seperated list of percentile values to be calculated for each measurement (default: 95,99)</LI>
+</UL>
 <H3>histogram</H3>
 <UL>
 <LI><b>histogram.buckets</b>: number of buckets for histogram output (default: 1000)</LI>
