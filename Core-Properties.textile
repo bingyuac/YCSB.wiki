@@ -35,6 +35,7 @@
 <H3>hdrhistogram</H3>
 <UL>
 <LI><b>hdrhistogram.percentiles</b>: comma seperated list of percentile values to be calculated for each measurement (default: 95,99)</LI>
+<LI><b>hdrhistogram.fileoutput=true|false</b> This option will enable periodical writes of the interval histogram into an output file. The path can be set through the 'hdrhistogram.output.path' property.
 </UL>
 <H3>histogram</H3>
 <UL>
