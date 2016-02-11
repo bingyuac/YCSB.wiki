@@ -1,4 +1,4 @@
-<h1><IMG SRC="http://research.yahoo.com/files/ycsb.jpg" width=150>&nbsp;&nbsp;&nbsp;Yahoo! Cloud Serving Benchmark (YCSB)</H1>
+<h1><IMG SRC="https://s.yimg.com/ge/labs/v1/files/ycsb.jpg" width=150>&nbsp;&nbsp;&nbsp;Yahoo! Cloud Serving Benchmark (YCSB)</H1>
 
 h2. News
 
