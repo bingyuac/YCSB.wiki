@@ -1,4 +1,4 @@
-YCSB is a framework for benchmarking systems. By itself, it is not particularly useful; only when you add code to interface with a data serving system is it useful. The current YCSB release (0.2.0) contains code to interface with the following systems:
+YCSB is a framework for benchmarking systems. By itself, it is not particularly useful; only when you add code to interface with a data serving system is it useful. The current YCSB release (0.7.0) contains code to interface with the following systems:
 
 - [Accumulo](https://accumulo.apache.org/)
 - [Cassandra](http://cassandra.apache.org/)
@@ -24,9 +24,9 @@ If you'll be running on Windows, please start by referencing [our prerequisites 
 
 Download the latest version:
 
-    curl -O --location https://github.com/brianfrankcooper/YCSB/releases/download/0.3.0/ycsb-0.3.0.tar.gz
-    tar xfvz ycsb-0.3.0.tar.gz
-    cd ycsb-0.3.0
+    curl -O --location https://github.com/brianfrankcooper/YCSB/releases/download/0.7.0/ycsb-0.7.0.tar.gz
+    tar xfvz ycsb-0.7.0.tar.gz
+    cd ycsb-0.7.0
 
 Or clone the git repository and build:
 
