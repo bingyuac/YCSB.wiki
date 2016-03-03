@@ -625,6 +625,7 @@ Once the release is out, there are a few final steps to take care of.
 * Close your release issue, include a message that points to the published release
 * Create a PR to update the top-level README.md to reference downloading the new version
 * Update the [top-level wiki page](https://github.com/brianfrankcooper/YCSB/wiki) to reference downloading the new version
+* Update [getting started](https://github.com/brianfrankcooper/YCSB/wiki/Getting-Started) to reference downloading the new version
 * Add your release issue to the [examples for future release managers](#Examples)
 
 # Examples
