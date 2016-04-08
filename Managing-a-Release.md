@@ -197,6 +197,8 @@ As folks work to verify a release candidate, they'll open PRs for problems they 
 
 As a simple example, consider the fix for #319 in the 0.2.0 release line. This was a problem with the scan operation in the Tarantool datastore binding that was discovered between RC2 and RC3.
 
+You can use something similar to ```git log --pretty=format:"%h %s (%cr)" --graph``` to get a view of commits and merges.
+
 Here's the fix landing in master:
 
 ```
