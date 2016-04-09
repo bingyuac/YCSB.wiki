@@ -268,7 +268,7 @@ And here's how master compared to the 0.2.0-staging branch at the time:
 * | | |   700b71c - Merge pull request #307 from busbey/issue-297 (4 weeks ago)
 ```
 
-To get this same fix in our release staging branch, we can ignore the merge and just use cherry-pick on the fix itself
+To get this same fix in our release staging branch, we can ignore the merge and just use cherry-pick on the fix itself (You may need to first issue a ```git fetch``` to grab in the recent history.)
 
 ```bash
   $ git cherry-pick 25e0ec8
@@ -352,7 +352,7 @@ fixes #319
 ```
 
 
-In some cases, you'll need to cherry pick multiple commits. The main caveat in that case is to make sure you pick them in the same order they were originally applied (bottom up if you're looking at the git log).
+In some cases, you'll need to cherry pick multiple commits. The main caveat in that case is to make sure you pick them in the same order they were originally applied (bottom up if you're looking at the git log).  You can use something like ```git cherry-pick A^..B``` where A is older than B, which will include the range of commits from A to B inclusive.
 
 If the fix you need came from a feature branch with multiple merges, or if any of those merges involved substantive changes you'll need to use some more advanced git features. Ask for help on the release issue and someone will help out. (and hopefully update this document!)
 
