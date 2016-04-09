@@ -65,6 +65,7 @@ Creating a release staging branch involves a couple of git commands and updating
   #
 
   # Update the following two variables before running this script.
+  # (Hint: VERSION is the version you are currently working to release)
   VERSION=0.3.0
   NEXT_VERSION=0.4.0
 
