@@ -642,3 +642,4 @@ Below are prior release issues, so you can get a better idea of timing and the k
 * Version 0.5.0 - RM Connor McCoy - [#456](https://github.com/brianfrankcooper/YCSB/issues/456)
 * Version 0.6.0 - RM Eugene Blikh - [#542](https://github.com/brianfrankcooper/YCSB/issues/542)
 * Version 0.7.0 - RM Kevin Risden - [#624](https://github.com/brianfrankcooper/YCSB/issues/624)
+* Version 0.8.0 - RM Chrisjan Matser - [#678](https://github.com/brianfrankcooper/YCSB/issues/678)
