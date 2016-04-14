@@ -608,16 +608,20 @@ It's usually helpful to tailor the template to the particular community, by putt
 
 Here's a list of communities we have previously announced our releases in (typically, you will need to sign up for an account to post to these boards):
 
-* [user@hbase](https://mail-archives.apache.org/mod_mbox/hbase-user/)
-* [user@cassandra](https://mail-archives.apache.org/mod_mbox/cassandra-user/)
-* [infinispan forum](https://developer.jboss.org/en/infinispan/)
-* [tarantool group](https://groups.google.com/forum/#!forum/tarantool) (if you read/write Russian, the [russian language tarantool forum](https://groups.google.com/forum/#!forum/tarantool-ru) is more active)
-* [user@accumulo](https://mail-archives.apache.org/mod_mbox/assumulo-user/)
-* [mongodb group](https://groups.google.com/forum/#!forum/mongodb-user)
-* [couchbase forum](https://forums.couchbase.com/c/other-product)
-* [elasticsearch forum](https://discuss.elastic.co/c/ecosystem)
-* [hypertable group](https://groups.google.com/forum/#!forum/hypertable-user)
-* [orientdb group](https://groups.google.com/forum/#!forum/orient-database)
+* [Apache Accumulo User Group](https://mail-archives.apache.org/mod_mbox/accumulo-user/)
+* [Apache Cassandra User Group](https://mail-archives.apache.org/mod_mbox/cassandra-user/)
+* [Apache Geode (incubating) User Group](https://mail-archives.apache.org/mod_mbox/geode-user/)
+* [Apache HBase User Group](https://mail-archives.apache.org/mod_mbox/hbase-user/)
+* [Apache Kudu (incubating) User Group](https://mail-archives.apache.org/mod_mbox/kudu-user/)
+* [Apache Solr User Group](https://mail-archives.apache.org/mod_mbox/lucene-solr-user/)
+* [Couchbase Forum](https://forums.couchbase.com/c/other-product)
+* [Elasticsearch Forum](https://discuss.elastic.co/c/ecosystem)
+* [Hypertable Forum](https://groups.google.com/forum/#!forum/hypertable-user)
+* [Infinispan Forum](https://developer.jboss.org/en/infinispan/)
+* [MongoDB Forum](https://groups.google.com/forum/#!forum/mongodb-user) 
+* [OrientDB Forum](https://groups.google.com/forum/#!forum/orient-database)
+* [Tarantool Forum](https://groups.google.com/forum/#!forum/tarantool)
+* [Tarantool-ru Forum](https://groups.google.com/forum/#!forum/tarantool-ru) - if you read/write Russian, the russian language tarantool forum is more active
 
 
 # Clean up
