@@ -608,7 +608,7 @@ It's usually helpful to tailor the template to the particular community, by putt
 
 Here's a list of communities we have previously announced our releases in (typically, you will need to sign up for an account to post to these boards):
 
-* [Aerospike Forum](https://discuss.aerospike.com/)
+* [Aerospike Forum](https://discuss.aerospike.com/c/general-discussion)
 * [Amazon DynamoDB Forum](https://forums.aws.amazon.com/forum.jspa?forumID=131)
 * [Amazon S3 Forum](https://forums.aws.amazon.com/forum.jspa?forumID=24)
 * [Apache Accumulo User Group](https://mail-archives.apache.org/mod_mbox/accumulo-user/)
