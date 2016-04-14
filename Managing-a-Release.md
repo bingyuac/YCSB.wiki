@@ -608,6 +608,9 @@ It's usually helpful to tailor the template to the particular community, by putt
 
 Here's a list of communities we have previously announced our releases in (typically, you will need to sign up for an account to post to these boards):
 
+* [Aerospike Forum](https://discuss.aerospike.com/)
+* [Amazon DynamoDB Forum](https://forums.aws.amazon.com/forum.jspa?forumID=131)
+* [Amazon S3 Forum](https://forums.aws.amazon.com/forum.jspa?forumID=24)
 * [Apache Accumulo User Group](https://mail-archives.apache.org/mod_mbox/accumulo-user/)
 * [Apache Cassandra User Group](https://mail-archives.apache.org/mod_mbox/cassandra-user/)
 * [Apache Geode (incubating) User Group](https://mail-archives.apache.org/mod_mbox/geode-user/)
@@ -616,8 +619,10 @@ Here's a list of communities we have previously announced our releases in (typic
 * [Apache Solr User Group](https://mail-archives.apache.org/mod_mbox/lucene-solr-user/)
 * [Couchbase Forum](https://forums.couchbase.com/c/other-product)
 * [Elasticsearch Forum](https://discuss.elastic.co/c/ecosystem)
+* [Google Cloud Datastore](https://groups.google.com/forum/#!forum/gcd-discuss)
 * [Hypertable Forum](https://groups.google.com/forum/#!forum/hypertable-user)
 * [Infinispan Forum](https://developer.jboss.org/en/infinispan/)
+* [Memcached Forum](https://groups.google.com/forum/#!forum/memcached)
 * [MongoDB Forum](https://groups.google.com/forum/#!forum/mongodb-user) 
 * [OrientDB Forum](https://groups.google.com/forum/#!forum/orient-database)
 * [Tarantool Forum](https://groups.google.com/forum/#!forum/tarantool)
