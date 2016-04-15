@@ -620,8 +620,6 @@ Here's a list of communities we have previously announced our releases in (typic
 * [Couchbase Forum](https://forums.couchbase.com/c/other-product)
 * [Elasticsearch Forum](https://discuss.elastic.co/c/ecosystem)
 * [Google Cloud Datastore](https://groups.google.com/forum/#!forum/gcd-discuss)
-* [Hypertable Forum](https://groups.google.com/forum/#!forum/hypertable-user)
-* [Infinispan Forum](https://developer.jboss.org/en/infinispan/)
 * [Memcached Forum](https://groups.google.com/forum/#!forum/memcached)
 * [MongoDB Forum](https://groups.google.com/forum/#!forum/mongodb-user) 
 * [OrientDB Forum](https://groups.google.com/forum/#!forum/orient-database)
