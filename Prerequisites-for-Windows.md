@@ -28,7 +28,7 @@ YCSB uses Gzip compressed Tar files to distribute its framework, datastore bindi
 
 * 7-Zip is open source software for compression available in a variety of language localizations. For more information [see the 7-Zip project page](http://www.7-zip.org/)
 * Cygwin is a collection of open source tools that includes the GNU tar program. For more information [see the Cygwin project page](http://www.cygwin.com/)
-* WinZip is a proprietary application for working with compressed files, with a free trail period. For more information [see the WinZip product page](http://winzip.com/windows/en/index.htm) 
+* WinZip is a proprietary application for working with compressed files, with a free trial period. For more information [see the WinZip product page](http://winzip.com/windows/en/index.htm) 
 
 For more information on opening tar.gz files see [this article from Tom Harrison](http://www.ofzenandcomputing.com/how-to-open-tar-gz-files/).
 
