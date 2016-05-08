@@ -27,7 +27,7 @@ There are many new serving databases available, including:
  * <A HREF="http://hypertable.org/">Hypertable</A>
  * <A HREF="http://incubator.apache.org/cassandra/">Cassandra</A>
  * <A HREF="http://couchbase.com/">Couchbase</A>
- * <A HREF="http://project-voldemort.com/">Voldemort</A>
+ * <A HREF="http://www.project-voldemort.com/">Voldemort</A>
  * <A HREF="http://www.mongodb.org/">MongoDB</A>
  * <A HREF="http://www.orientdb.org/">OrientDB</A>
  * <A HREF="http://www.infinispan.org/">Infinispan</A>
