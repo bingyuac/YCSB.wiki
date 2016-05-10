@@ -14,7 +14,7 @@ YCSB is a framework for benchmarking systems. By itself, it is not particularly 
 - [Redis](http://redis.io/)
 - [Tarantool](http://tarantool.org/)
 
-Refer to [here] (https://gist.github.com/stfeng/3b46e4550c046715765d13356c686f58) for a complete list of DBs supported as of version 0.9.0.
+Refer to [here] (https://gist.github.com/stfeng/3b46e4550c046715765d13356c686f58#tested-databases) for a complete list of DBs supported as of version 0.9.0.
 
 It is straightforward to interface with other database systems - see [[Adding a Database]].
 
